@@ -6,16 +6,16 @@ Complete **16-week development plan** for Mobile Bill Splitter application with 
 
 ## 📋 Table of Contents
 
-1. [Project Overview](#project-overview)
-2. [Time Commitment & Schedule](#time-commitment--schedule)
-3. [Timeline Summary](#timeline-summary)
-4. [Phase 1: Planning & Setup](#phase-1-planning--setup-weeks-1-2)
-5. [Phase 2: Core Development](#phase-2-core-development-weeks-3-10)
-6. [Phase 3: Email Integration](#phase-3-email-integration-weeks-11-12)
-7. [Phase 4: Testing & Polish](#phase-4-testing--polish-weeks-13-15)
-8. [Phase 5: Deployment](#phase-5-deployment-week-16)
-9. [Success Metrics](#success-metrics)
-10. [Tips for Part-Time Development](#tips-for-part-time-development)
+1. [Project Overview](#-project-overview)
+2. [Time Commitment & Schedule](#-time-commitment--schedule)
+3. [Timeline Summary](#-timeline-summary)
+4. [Phase 1: Planning & Setup](#-phase-1-planning--setup-weeks-1-2)
+5. [Phase 2: Core Development](#-phase-2-core-development-weeks-3-10)
+6. [Phase 3: Email Integration](#-phase-3-email-integration-weeks-11-12)
+7. [Phase 4: Testing & Polish](#-phase-4-testing--polish-weeks-13-15)
+8. [Phase 5: Deployment](#-phase-5-deployment-week-16)
+9. [Success Metrics](#-success-metrics)
+10. [Tips for Part-Time Development](#-tips-for-part-time-development)
 
 ---
 
